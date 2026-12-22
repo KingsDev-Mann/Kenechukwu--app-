@@ -1,0 +1,8 @@
+{
+  "name": "Remix Kira",
+  "description": "Smart task manager with personal progress tracking and featured productivity suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
